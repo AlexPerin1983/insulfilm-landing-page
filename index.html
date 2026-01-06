@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A ferramenta definitiva para aplicadores de insulfilm que querem parar de perder dinheiro com desperdício de película.">
+    <title>Insulfilm PRO | A Ferramenta Que Todo Aplicador Precisa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Audio Player -->
+    <div class="audio-player" id="audioPlayer">
+        <button class="audio-btn audio-toggle" id="audioToggle" title="Ouvir narração">
+            <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path d="M8 5v14l11-7z" />
+            </svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" width="18" height="18" style="display:none">
+                <rect x="6" y="4" width="4" height="16" />
+                <rect x="14" y="4" width="4" height="16" />
+            </svg>
+        </button>
+        <div class="audio-info">
+            <span class="audio-label" id="audioLabel">🎧 Ouvir</span>
+            <div class="audio-time"><span id="currentTime">0:00</span></div>
+            <div class="audio-progress" id="progressContainer">
+                <div class="audio-progress-bar" id="audioProgress"></div>
+            </div>
+        </div>
+        <audio id="audioElement" preload="metadata">
+            <source src="audio/voz gerada por IA.wav" type="audio/wav">
+        </audio>
+    </div>
+
+    <!-- FLOATING CTA - SEMPRE VISÍVEL -->
+    <div class="floating-cta" id="floatingCta">
+        <a href="#oferta" class="floating-cta-btn"><span class="pulse-dot"></span>QUERO ASSUMIR O CONTROLE AGORA</a>
+    </div>
+
+    <!-- ========================================
+     CARTA DE VENDAS - INÍCIO
+     ======================================== -->
+
+    <!-- HOOK - Abertura que prende -->
+    <section class="letter-section letter-hook">
+        <div class="container">
+            <p class="whisper">Uma mensagem de Alex Perin para aplicadores de insulfilm</p>
+            <h1 class="headline">Você está deixando <span class="highlight">dinheiro no lixo</span></h1>
+            <div class="divider"></div>
+            <p class="tagline">...e nem percebe.</p>
+        </div>
+    </section>
+
+    <!-- PROVA SOCIAL - Estatísticas -->
+    <section class="letter-section">
+        <div class="container">
+            <span class="emoji-label">📊</span>
+            <p class="label-text">Um estudo recente revelou:</p>
+
+            <div class="proof-block">
+                <p>Aplicadores de película desperdiçam, <strong>em média</strong>,</p>
+                <p class="quote-featured">"entre 25% e 35% do material comprado."</p>
+            </div>
+
+            <p class="statement">Isso mesmo.</p>
+            <p class="statement">Você leu certo.</p>
+
+            <p class="statement">👉 De cada <strong>3 metros de película</strong> que sai do seu estoque, <em>quase 1
+                    metro vira lixo</em>.</p>
+
+            <p>👉 E com markup que passa fácil de <strong>600%</strong> — chegando a <strong>1000%</strong>.</p>
+        </div>
+
+        <p class="fact-statement"><em>Isso é fato.</em></p>
+    </section>
+
+    <!-- CONFRONTO -->
+    <section class="letter-section section-confronto">
+        <div class="container">
+            <span class="emoji-label">🔥</span>
+            <p class="label-text">Agora eu quero te confrontar com uma pergunta:</p>
+
+            <blockquote class="big-question">
+                Se isso é verdade…<br>
+                <strong>por que tantos aplicadores ainda <em>aceitam viver de migalhas</em>?</strong>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- O PROBLEMA NÃO É GANHAR POUCO -->
+    <section class="letter-section">
+        <div class="container">
+            <h2 class="section-headline">❌ O PROBLEMA <em>NÃO É</em> GANHAR POUCO</h2>
+
+            <p class="statement">Você trabalha com um produto onde:</p>
+
+            <ul class="simple-list benefit">
+                <li>o custo é <strong>baixo</strong></li>
+                <li>a margem de lucro é <strong>altíssima</strong></li>
+                <li>o markup é <strong>absurdo</strong>, fora do padrão de 90% dos trabalhadores comuns</li>
+            </ul>
+
+            <p class="pause">E mesmo assim…</p>
+
+            <ul class="simple-list problem">
+                <li>não consegue contratar ninguém</li>
+                <li>depende <strong>100% de você</strong></li>
+                <li>seu corpo e sua mente não conseguem se afastar <em>um único dia</em> do trabalho</li>
+            </ul>
+
+            <p class="conclusion">👉 Então o problema <strong>não é ganhar pouco</strong>.</p>
+        </div>
+    </section>
+
+    <!-- A VERDADE -->
+    <section class="letter-section section-truth">
+        <div class="container">
+            <span class="emoji-label">💥</span>
+            <p class="label-text">A verdade que ninguém fala</p>
+
+            <p class="statement">A verdade é simples:</p>
+
+            <blockquote class="quote-featured">
+                "Dinheiro não aceita desaforo."
+            </blockquote>
+
+            <p class="statement">E eu vou te provar isso <strong>agora</strong>.</p>
+        </div>
+    </section>
+
+    <!-- CREDIBILIDADE - Grupos -->
+    <section class="letter-section">
+        <div class="container">
+            <p class="statement">Hoje eu administro um grupo de aplicadores<br>
+                e participo de outros grupos fechados,<br>
+                formados <em>exclusivamente</em> por aplicadores de insulfilm<br>
+                que operam exatamente nesse nível que eu descrevi aqui.</p>
+
+            <div class="credibility-cards">
+                <div class="cred-card">Gente de obra.</div>
+                <div class="cred-card">Gente que compra bobina toda semana.</div>
+                <div class="cred-card">Gente que sente no bolso quando algo dá errado.</div>
+                <div class="cred-card">Aplicadores que estão no <strong>campo de batalha</strong> todos os dias.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUEM É ESSE CARA -->
+    <section class="letter-section section-alt">
+        <div class="container">
+            <span class="emoji-label">👤</span>
+            <h2 class="section-headline">"Quem é esse cara?"</h2>
+
+            <p class="statement">Talvez você esteja se perguntando:</p>
+
+            <div class="thought-bubble">
+                <p><em>"O que esse cara tá dizendo?"</em></p>
+                <p><em>"Quem é esse cara?"</em></p>
+                <p><em>"Onde ele quer chegar?"</em></p>
+                <p><em>"Vai tentar me vender o quê?"</em></p>
+            </div>
+
+            <p class="pause">Calma aí.<br><strong>Eu já chego lá.</strong></p>
+        </div>
+    </section>
+
+    <!-- AUTORIDADE -->
+    <section class="letter-section">
+        <div class="container">
+            <span class="emoji-label">👷‍♂️</span>
+            <h2 class="section-headline">QUEM SOU EU PRA FALAR ISSO?</h2>
+
+            <div class="author-intro">
+                <p class="author-name">Meu nome é <strong>Alex Perin</strong>.</p>
+                <p>Tenho <strong>43 anos</strong>.</p>
+                <p>Trabalhei com aplicação de película<br>
+                    <strong>dos meus 16 até os 43 anos</strong>.
+                </p>
+                <p>Foram <em>quase três décadas</em> nessa luta.</p>
+            </div>
+
+            <p class="statement">Sei bem como é:</p>
+
+            <ul class="experience-list">
+                <li>não ter um soprador para moldar o filme</li>
+                <li>remover um vigia de um <strong>Monzão</strong> para não pegar contaminação</li>
+                <li>sacar um quebra-vento de uma <strong>Golzinha</strong> para fazer cortes precisos</li>
+                <li>dar um corte cirúrgico na borracha para não deixar entrar luz</li>
+            </ul>
+
+            <p class="statement">E, muitas vezes…</p>
+
+            <p class="emotional-text">cortando, errando, refazendo, perdendo material,<br>
+                vivendo exatamente as mesmas dores<br>
+                que muitos aplicadores viveram — <em>e ainda vivem</em> — hoje.</p>
+        </div>
+    </section>
+
+    <!-- TRANSIÇÃO -->
+    <section class="letter-section section-transition">
+        <div class="container">
+            <p class="statement">Hoje, eu crio <strong>produtos e soluções</strong> que ajudam aplicadores de insulfilm
+                a:</p>
+
+            <ul class="simple-list benefit">
+                <li>organizar melhor a rotina</li>
+                <li>fechar gargalos invisíveis</li>
+                <li>reduzir erros</li>
+                <li>aumentar faturamento trabalhando de forma mais organizada</li>
+            </ul>
+
+            <p class="pause"><em>Mas sobre mim, a gente pode falar em outro momento.</em></p>
+        </div>
+    </section>
+
+    <!-- A PRAGA SILENCIOSA -->
+    <section class="letter-section section-problem">
+        <div class="container">
+            <span class="emoji-label">🧨</span>
+            <h2 class="section-headline">A PRAGA SILENCIOSA DO SEU NEGÓCIO</h2>
+
+            <p class="statement">Hoje eu vim falar de um problema que <strong>eu mesmo tive</strong>,<br>
+                extremamente comum entre aplicadores<br>
+                e quase nunca percebido e tratado do jeito certo:</p>
+
+            <p class="diagnosis">👉 <strong>O mau gerenciamento de estoque.</strong></p>
+
+            <p class="statement">Uma praga <em>silenciosa</em>:</p>
+
+            <ul class="simple-list problem">
+                <li>não aparece no orçamento</li>
+                <li>não chama atenção no dia a dia</li>
+            </ul>
+
+            <p class="conclusion">Mas corrói seu faturamento aos poucos,<br>
+                abrindo um <strong>buraco enorme</strong> no seu bolso.</p>
+        </div>
+    </section>
+
+    <!-- O QUE ESSE BURACO SIGNIFICA -->
+    <section class="letter-section">
+        <div class="container">
+            <span class="emoji-label">💰</span>
+            <h2 class="section-headline">O QUE ESSE BURACO <em>REALMENTE</em> SIGNIFICA</h2>
+
+            <p class="statement">E sabe o que esse buraco representa na prática?</p>
+
+            <p class="big-reveal">👉 Um funcionário a mais que você poderia empregar<br>
+                <strong>sem tirar uma única moeda do bolso.</strong>
+            </p>
+
+            <p class="pause">Calma.</p>
+
+            <p class="statement">Isso não é força de expressão.<br>
+                Não é contratar gastando mais.<br>
+                Não é aumentar custo.<br>
+                Não é fazer loucura.</p>
+
+            <p class="warning-text"><em>Não se empolgue…</em></p>
+
+            <p class="conclusion">É simplesmente <strong>parar de perder dinheiro</strong><br>
+                que já saiu do seu caixa — e você nem percebeu.</p>
+        </div>
+    </section>
+
+    <!-- A CONTA SIMPLES -->
+    <section class="letter-section section-math">
+        <div class="container">
+            <span class="emoji-label">🔢</span>
+            <h2 class="section-headline">A CONTA SIMPLES <em>(E INCÔMODA)</em></h2>
+
+            <p class="statement">Faz essa conta comigo.<br><em>Bem simples.</em></p>
+
+            <div class="math-box">
+                <p>Suponha que você fature <strong>R$ 7.000</strong> por mês.</p>
+                <p class="small-text">Nada fora da realidade para um aplicador solo.</p>
+
+                <p>Agora lembra do que eu te mostrei:</p>
+                <p class="highlight-text">👉 em média, cerca de <strong>30% do estoque</strong> vira desperdício.</p>
+
+                <div class="math-result">
+                    <span class="equation">30% de R$ 7.000 =</span>
+                    <span class="answer">R$ 2.100</span>
+                </div>
+            </div>
+
+            <p class="impact-text">👉 <strong>R$ 2.100</strong> por mês indo para o lixo.<br>
+                Todo mês.<br>
+                Sem barulho.<br>
+                Sem você perceber… <em>silenciosamente</em>.</p>
+        </div>
+    </section>
+
+    <!-- RESPONDA COM SINCERIDADE -->
+    <section class="letter-section section-alt">
+        <div class="container">
+            <span class="emoji-label">❓</span>
+            <h2 class="section-headline">AGORA RESPONDA COM SINCERIDADE</h2>
+
+            <p class="question-text">Você gostaria de ter um colaborador cuidando só do seu estoque,<br>
+                tirando essa sobrecarga das suas costas,<br>
+                usando esses mesmos <strong>R$ 2.100</strong>?</p>
+
+            <p class="pause">Pois é.</p>
+
+            <p class="statement"><strong>Esse dinheiro já está saindo do seu bolso hoje.</strong></p>
+
+            <p class="statement">A diferença é que hoje ele:</p>
+
+            <ul class="simple-list problem">
+                <li>vira retalho</li>
+                <li>vira sobra</li>
+                <li>vira prejuízo <em>invisível</em></li>
+                <li>vira desordem</li>
+                <li>vira <strong>amadorismo</strong></li>
+            </ul>
+
+            <p class="statement">Mas <strong>poderia</strong> virar:</p>
+
+            <ul class="simple-list benefit">
+                <li>alguém trabalhando para você</li>
+                <li>organização</li>
+                <li>tranquilidade</li>
+                <li>crescimento</li>
+                <li><strong>profissionalismo</strong></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- A VIRADA DE CHAVE -->
+    <section class="letter-section section-solution">
+        <div class="container">
+            <span class="emoji-label">🔑</span>
+            <h2 class="section-headline">A VIRADA DE CHAVE</h2>
+
+            <p class="statement">Quando você resolve isso, algo muda <em>de verdade</em>:</p>
+
+            <ul class="simple-list benefit">
+                <li>você deixa de carregar tudo sozinho</li>
+                <li>consegue se afastar da operação <strong>sem medo</strong></li>
+                <li>para de trabalhar às cegas, no improviso</li>
+                <li>passa a ter <strong>controle</strong></li>
+            </ul>
+
+            <p class="statement">E mesmo depois de organizar tudo isso…</p>
+
+            <p class="big-reveal">👉 <strong>ainda sobra dinheiro.</strong></p>
+
+            <p class="statement">Porque você não criou custo novo.<br>
+                Você apenas <strong>recuperou dinheiro perdido</strong>.</p>
+
+            <div class="benefits-trio">
+                <p>Isso te dá:</p>
+                <p><strong>mais tempo</strong></p>
+                <p><strong>mais clareza</strong></p>
+                <p><strong>mais liberdade</strong></p>
+            </div>
+
+            <p class="conclusion">Para crescer sua empresa <em>trabalhando menos</em> e <strong>prosperando
+                    mais</strong>.</p>
+        </div>
+    </section>
+
+    <!-- ENTENDA ISSO DE UMA VEZ -->
+    <section class="letter-section section-urgency">
+        <div class="container">
+            <span class="emoji-label">🚨</span>
+            <h2 class="section-headline">ENTENDA ISSO DE UMA VEZ POR TODAS</h2>
+
+            <p class="statement">O problema nunca foi <em>faturar pouco</em>.<br>
+                O problema foi <strong>aceitar</strong>:</p>
+
+            <ul class="simple-list problem">
+                <li>desperdício</li>
+                <li>má gestão</li>
+            </ul>
+
+            <p class="statement">como algo <em>normal</em>.</p>
+
+            <p class="statement">Quando você entende isso e corrige,<br>
+                não muda só a forma como você gerencia o estoque.</p>
+
+            <p class="big-reveal">👉 <strong>Muda o tamanho da sua empresa.</strong></p>
+
+            <p class="transition-text">E agora que você entendeu onde o dinheiro está vazando…</p>
+
+            <p class="conclusion"><em>faz todo sentido te mostrar como fechar esse gargalo.</em></p>
+        </div>
+    </section>
+
+    <!-- O QUE A FERRAMENTA FAZ -->
+    <section class="letter-section">
+        <div class="container">
+            <span class="emoji-label">🔧</span>
+            <h2 class="section-headline">O QUE ESSA FERRAMENTA FAZ, <em>NA PRÁTICA</em></h2>
+
+            <p class="statement">Nada de teoria.</p>
+
+            <p class="statement">Você simplesmente:</p>
+
+            <ol class="steps-list">
+                <li>✅ adiciona as <strong>medidas das janelas ou vidros</strong></li>
+                <li>✅ informa a <strong>largura da bobina</strong></li>
+                <li>✅ e o sistema monta automaticamente o <strong>melhor plano de corte possível</strong></li>
+            </ol>
+
+            <p class="statement">Ele calcula, organiza e encontra as combinações ideais<br>
+                para <strong>reduzir sobras</strong><br>
+                e <strong>reaproveitar retalhos</strong><br>
+                que normalmente iriam para o lixo.</p>
+
+            <p class="metaphor">É como ter um <strong>raio-X do seu estoque</strong> na palma da mão.</p>
+        </div>
+    </section>
+
+    <!-- O RESULTADO REAL -->
+    <section class="letter-section section-results">
+        <div class="container">
+            <span class="emoji-label">💰</span>
+            <h2 class="section-headline">O RESULTADO <em>REAL</em></h2>
+
+            <p class="statement">Na prática, isso significa:</p>
+
+            <ul class="simple-list benefit">
+                <li>economia média de <strong>R$ 100 a R$ 200</strong> em aplicações simples</li>
+                <li>muito mais <strong>segurança</strong> antes de chegar na obra</li>
+                <li>menos erro, menos improviso, menos retrabalho</li>
+                <li>estoque <strong>organizado e previsível</strong></li>
+            </ul>
+
+            <p class="statement">Ou seja:</p>
+
+            <div class="result-bullets">
+                <p>👉 <strong>mais lucro</strong> sem vender mais</p>
+                <p>👉 <strong>mais controle</strong> sem complicação</p>
+                <p>👉 <strong>menos peso</strong> nas suas costas</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- O QUE MUDA DE VERDADE -->
+    <section class="letter-section">
+        <div class="container">
+            <span class="emoji-label">🚀</span>
+            <h2 class="section-headline">O QUE MUDA DE VERDADE</h2>
+
+            <p class="statement">Quando o corte deixa de ser improviso e vira <strong>processo</strong>:</p>
+
+            <ul class="simple-list benefit">
+                <li>seu estoque ganha <strong>saúde</strong></li>
+                <li>seu lucro <strong>para de vazar</strong></li>
+                <li>sua operação começa a <strong>trabalhar a seu favor</strong></li>
+            </ul>
+
+            <p class="statement">Você para de torcer para "dar".<br>
+                E passa a <strong>saber</strong> que vai sobrar,<br>
+                já antecipando o próximo projeto.</p>
+
+            <p class="cta-text"><strong>Chega de trabalhar no escuro.</strong></p>
+
+            <p class="statement">Assuma o controle do seu estoque.<br>
+                Reduza erros.<br>
+                Tenha <strong>previsibilidade</strong> em cada corte do seu dia a dia.</p>
+        </div>
+    </section>
+
+    <!-- QUEBRA DE PADRÃO -->
+    <section class="letter-section section-break">
+        <div class="container">
+            <span class="emoji-label">⚠️</span>
+            <h2 class="section-headline">QUEBRA DE PADRÃO <em>(A VERDADE DE 2026)</em></h2>
+
+            <p class="statement">Agora eu preciso ser <strong>direto</strong> com você:</p>
+
+            <p class="statement">👉 tocar um negócio com esse nível de margem<br>
+                <strong>sem ferramenta digital</strong><br>
+                tem nome:
+            </p>
+
+            <p class="diagnosis-big"><strong>Analfabetismo digital.</strong></p>
+
+            <p class="statement">E não é xingamento.<br>
+                É <em>diagnóstico</em>.</p>
+
+            <p class="statement">Hoje, todo profissional sério carrega o negócio <strong>na palma da mão</strong>.</p>
+
+            <p class="conclusion">Quem insiste no improviso paga caro em:<br>
+                <strong>erro, desperdício e estagnação</strong>.
+            </p>
+        </div>
+    </section>
+
+    <!-- ANCORAGEM DE PREÇO -->
+    <section class="letter-section">
+        <div class="container">
+            <span class="emoji-label">💰</span>
+            <h2 class="section-headline">AGORA DEIXA EU SER DIRETO COM VOCÊ</h2>
+
+            <p class="statement">Essa ferramenta <strong>não nasceu para custar barato</strong>.</p>
+
+            <p class="statement">Ferramentas parecidas:</p>
+
+            <div class="price-anchor">
+                <p class="crossed">nos Estados Unidos e Europa custam em média <strong>US$ 100 por mês</strong></p>
+                <p class="crossed">no Brasil, soluções semelhantes giram em torno de <strong>R$ 79 por mês</strong></p>
+            </div>
+
+            <p class="statement">E mesmo assim…</p>
+
+            <ul class="simple-list benefit">
+                <li>👉 <strong>nenhuma</strong> foi criada por quem viveu quase três décadas aplicando película</li>
+                <li>👉 <strong>nenhuma</strong> evolui com feedback diário de aplicadores reais</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- POR QUE NÃO CUSTA ISSO -->
+    <section class="letter-section section-alt">
+        <div class="container">
+            <span class="emoji-label">⚠️</span>
+            <h2 class="section-headline">POR QUE ENTÃO ISSO <em>NÃO</em> CUSTA ISSO?</h2>
+
+            <p class="statement">Porque você <strong>não está entrando</strong> em um produto pronto.</p>
+
+            <p class="statement">Você está entrando em um <strong>pré-lançamento real</strong>.</p>
+
+            <p class="statement">Essa ferramenta está em <em>fase beta</em>,<br>
+                sendo construída e aprimorada<br>
+                com uma <strong>comunidade ativa</strong> de aplicadores.</p>
+
+            <p class="conclusion">Por isso, a condição agora é <strong>especial</strong>.</p>
+        </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="letter-section section-offer" id="oferta">
+        <div class="container">
+            <span class="emoji-label">🔓</span>
+            <h2 class="section-headline">CONDIÇÃO DE PRÉ-LANÇAMENTO</h2>
+
+            <div class="offer-box">
+                <div class="price-display">
+                    <span class="currency">R$</span>
+                    <span class="price">39</span>
+                </div>
+
+                <ul class="offer-details">
+                    <li>👉 <strong>6 meses</strong> de acesso completo</li>
+                    <li>👉 pagamento <strong>único</strong></li>
+                    <li>👉 <strong>sem mensalidade</strong></li>
+                    <li>👉 <strong>sem cobrança recorrente</strong></li>
+                </ul>
+
+                <p class="offer-note">Menos que um erro de corte.<br>
+                    Menos que um metro de película desperdiçado.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAZ A ÚLTIMA CONTA -->
+    <section class="letter-section">
+        <div class="container">
+            <span class="emoji-label">🧠</span>
+            <h2 class="section-headline">FAZ A ÚLTIMA CONTA COMIGO</h2>
+
+            <p class="statement">Você viu que:</p>
+
+            <ul class="simple-list benefit">
+                <li>uma aplicação simples pode economizar <strong>R$ 100 a R$ 200</strong></li>
+                <li>o desperdício mensal passa fácil de <strong>R$ 2.000</strong></li>
+            </ul>
+
+            <p class="statement">Agora compara isso com:</p>
+
+            <p class="big-reveal">👉 <strong>R$ 39</strong> por seis meses de uso.</p>
+
+            <p class="statement">Isso não é custo.</p>
+
+            <p class="conclusion">👉 É <strong>blindagem de lucro</strong>.</p>
+        </div>
+    </section>
+
+    <!-- AVISO FINAL -->
+    <section class="letter-section section-warning">
+        <div class="container">
+            <span class="emoji-label">🚨</span>
+            <h2 class="section-headline">AVISO FINAL</h2>
+
+            <p class="statement">Quando essa ferramenta sair da fase beta:</p>
+
+            <ul class="simple-list problem">
+                <li>o preço <strong>sobe</strong></li>
+                <li>o modelo <strong>muda</strong></li>
+                <li>e essa condição <strong>não volta</strong></li>
+            </ul>
+
+            <p class="statement">Quem entra <strong>agora</strong>:</p>
+
+            <ul class="simple-list benefit">
+                <li>trava o preço</li>
+                <li>participa da construção</li>
+                <li>e sai na frente de quem continuar no improviso</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- A DECISÃO -->
+    <section class="letter-section section-decision">
+        <div class="container">
+            <span class="emoji-label">🔘</span>
+            <h2 class="section-headline">A DECISÃO É <em>SUA</em></h2>
+
+            <p class="statement">Ou você:</p>
+
+            <div class="decision-grid">
+                <div class="decision-bad">
+                    <ul>
+                        <li>continua cortando no olho</li>
+                        <li>aceita o desperdício</li>
+                        <li>e trabalha no escuro</li>
+                    </ul>
+                </div>
+
+                <p class="decision-or"><strong>Ou você:</strong></p>
+
+                <div class="decision-good">
+                    <ul>
+                        <li>coloca <strong>inteligência</strong> no corte</li>
+                        <li><strong>controle</strong> no estoque</li>
+                        <li><strong>previsibilidade</strong> no lucro</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="final-offer">
+                <p>👉 <strong>R$ 39</strong></p>
+                <p>👉 6 meses de acesso</p>
+                <p>👉 zero mensalidade</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="letter-section section-faq">
+        <div class="container">
+            <span class="emoji-label">❓</span>
+            <h2 class="section-headline">PERGUNTAS FREQUENTES</h2>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question"><span>Funciona em qualquer dispositivo?</span><span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p><strong>Sim!</strong> Android, iPhone, Windows, Mac — qualquer dispositivo com navegador.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>Precisa instalar algum programa?</span><span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p><strong>Não!</strong> Funciona direto no navegador. Não ocupa espaço no seu celular.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>Funciona sem internet?</span><span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p><strong>Sim!</strong> A ferramenta consome poucos dados e funciona mesmo offline.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>Como recebo o acesso?</span><span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p><strong>Imediatamente!</strong> Após o pagamento, você recebe por e-mail na hora.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>É difícil de usar?</span><span class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p><strong>Muito fácil!</strong> Se você sabe usar WhatsApp, sabe usar a ferramenta.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>Posso usar em mais de um aparelho?</span><span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p><strong>Sim!</strong> Seus dados ficam sincronizados entre todos os dispositivos.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>O que acontece depois dos 6 meses?</span><span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Você terá opção de <strong>renovação especial</strong> com condições exclusivas para quem
+                            entrou no pré-lançamento.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>A ferramenta é atualizada?</span><span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p><strong>Constantemente!</strong> A ferramenta evolui com feedback diário de aplicadores
+                            reais.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="letter-section section-cta">
+        <div class="container">
+            <a href="#" class="cta-button" id="ctaButton">🔘 QUERO ASSUMIR O CONTROLE TOTAL DO MEU ESTOQUE AGORA</a>
+
+            <div class="guarantees">
+                <p>🔒 Pagamento único</p>
+                <p>🛡️ Ferramenta em beta com comunidade ativa</p>
+                <p>⚠️ Preço de pré-lançamento por tempo limitado</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Alex Perin. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
