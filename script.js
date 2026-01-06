@@ -37,21 +37,21 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    // Update progress bar (Non-linear - faster start, slower end)
-    // At 1 minute (60s), bar shows ~60% to give perception of short audio
+    // Update progress bar (Non-linear - AGGRESSIVE)
+    // At 10% of audio, bar shows 60% to give perception of very short audio
     function updateProgress() {
         if (audio && audio.duration && !isNaN(audio.duration) && audio.duration > 0) {
             const currentTime = audio.currentTime;
             const duration = audio.duration;
 
-            // Non-linear progress: use logarithmic curve
-            // Formula: At 60 seconds = 60% progress (for perception of short audio)
-            // Using power function: progress = (time/duration)^0.6 for faster start
+            // Non-linear progress: very aggressive curve
+            // Formula: 10% audio = 60% bar progress
+            // Using power function: pow(0.10, 0.22) ≈ 0.60
             const linearPercent = currentTime / duration;
 
-            // Apply easing: faster progress at start, slower at end
-            // pow(x, 0.5) makes it advance faster initially
-            const easedPercent = Math.pow(linearPercent, 0.5) * 100;
+            // Apply aggressive easing: pow(x, 0.22)
+            // 10% audio → 60% bar | 30% audio → 78% bar | 50% audio → 87% bar
+            const easedPercent = Math.pow(linearPercent, 0.22) * 100;
 
             audioProgress.style.width = Math.min(easedPercent, 100) + '%';
         }
