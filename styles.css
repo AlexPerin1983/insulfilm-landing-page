@@ -903,3 +903,155 @@ strong {
         padding: 16px 20px;
     }
 }
+/* ========================================
+   IMPACT HEADER (HOOK) - POSTER STYLE
+   ======================================== */
+
+/* Fonte Kangge */
+@font-face {
+    font-family: 'Kangge';
+    src: url('fontes/Kangge.woff2') format('woff2'),
+         url('fontes/Kangge.ttf') format('truetype'),
+         url('fontes/Kangge.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Hook Section Base */
+.letter-hook {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px 60px;
+}
+
+.whisper {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.impact-container {
+    position: relative;
+    display: inline-block;
+    margin: 1.5rem 0 2rem;
+    z-index: 1;
+    max-width: 100%;
+    padding: 0 10px;
+}
+
+/* Tipografia Gigante Kangge */
+.font-impact {
+    font-family: 'Kangge', sans-serif;
+    font-size: clamp(3.5rem, 22vw, 9rem);
+    line-height: 0.75;
+    color: var(--text-dark);
+    text-transform: uppercase;
+    margin: 0;
+    letter-spacing: -2px;
+    position: relative;
+    z-index: 2;
+    display: block;
+    word-wrap: break-word;
+}
+
+.impact-highlight {
+    color: var(--accent-cta);
+}
+
+/* Ícones flutuantes - Base */
+.impact-icon {
+    position: absolute;
+    z-index: 3;
+    filter: drop-shadow(0 8px 12px rgba(0,0,0,0.12)) 
+            invert(46%) sepia(66%) saturate(3024%) hue-rotate(1deg) brightness(103%) contrast(106%);
+    animation: floatIcon 5s ease-in-out infinite;
+    max-width: 18%;
+}
+
+/* Posicionamento dos ícones - Mobile First */
+.icon-rodo {
+    width: clamp(60px, 18vw, 140px);
+    top: 0%;
+    left: 8%;
+    transform: rotate(-12deg);
+    animation-delay: 0s;
+}
+
+.icon-spray {
+    width: clamp(55px, 16vw, 130px);
+    top: 44%;
+    right: 5%;
+    transform: rotate(18deg);
+    animation-delay: 2s;
+}
+
+.icon-bobina {
+    width: clamp(70px, 20vw, 160px);
+    bottom: 5%;
+    left: 12%;
+    transform: rotate(-8deg);
+    animation-delay: 4s;
+}
+
+/* Animação de flutuar */
+@keyframes floatIcon {
+    0%, 100% { transform: translateY(0) rotate(var(--rotation)); }
+    50% { transform: translateY(-12px) rotate(var(--rotation)); }
+}
+
+.icon-rodo { --rotation: -12deg; }
+.icon-spray { --rotation: 18deg; }
+.icon-bobina { --rotation: -8deg; }
+
+/* Divider */
+.divider {
+    width: 50px;
+    height: 3px;
+    background: var(--text-dark);
+    margin: 0 auto 1.5rem;
+}
+
+/* Tagline */
+.tagline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.1rem, 4.5vw, 1.8rem);
+    font-weight: 500;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* Tablet/Desktop adjustments */
+@media (min-width: 600px) {
+    .font-impact {
+        font-size: clamp(5rem, 15vw, 9rem);
+        line-height: 0.8;
+        letter-spacing: 0px;
+    }
+    
+    .impact-icon {
+        max-width: 15%;
+    }
+    
+    .icon-rodo {
+        top: -10%;
+        left: -5%;
+    }
+    
+    .icon-spray {
+        top: 40%;
+        right: -8%;
+    }
+    
+    .icon-bobina {
+        bottom: -8%;
+        left: 8%;
+    }
+}
+
