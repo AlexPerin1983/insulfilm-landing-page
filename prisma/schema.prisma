@@ -1,0 +1,60 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Provider {
+  id        String            @id @default(cuid())
+  email     String            @unique
+  name      String
+  whatsapp  String
+  city      String
+  templates ServiceTemplate[]
+  createdAt DateTime          @default(now())
+}
+
+model ServiceTemplate {
+  id          String      @id @default(cuid())
+  providerId  String
+  provider    Provider    @relation(fields: [providerId], references: [id])
+  title       String
+  description String
+  priceFrom   Float
+  category    String
+  condoName   String?
+  slug        String      @unique
+  photos      String[]    // URLs das fotos
+  qrCode      QRCode?
+  events      ScanEvent[]
+  createdAt   DateTime    @default(now())
+}
+
+model QRCode {
+  id         String          @id @default(cuid())
+  templateId String          @unique
+  template   ServiceTemplate @relation(fields: [templateId], references: [id])
+  imageUrl   String
+  createdAt  DateTime        @default(now())
+}
+
+model ScanEvent {
+  id         String          @id @default(cuid())
+  templateId String
+  template   ServiceTemplate @relation(fields: [templateId], references: [id])
+  type       EventType
+  createdAt  DateTime        @default(now())
+}
+
+enum EventType {
+  SCAN
+  WHATSAPP
+  CALL
+  LEAD
+}

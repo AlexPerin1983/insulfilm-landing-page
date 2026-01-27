@@ -1,5 +1,5 @@
-/* ========================================
-   CARTA DE VENDAS - ESTILO MILIONÁRIO
+﻿/* ========================================
+   CARTA DE VENDAS - ESTILO MILIONÃRIO
    Mobile-First Premium Design
    ======================================== */
 
@@ -48,7 +48,7 @@ body {
 }
 
 /* ========================================
-   FLOATING CTA - SEMPRE VISÍVEL
+   FLOATING CTA - SEMPRE VISÃVEL
    ======================================== */
 .floating-cta {
     position: fixed;
@@ -341,7 +341,7 @@ strong {
 }
 
 .simple-list.benefit li::before {
-    content: "✓";
+    content: "âœ“";
     position: absolute;
     left: 0;
     color: var(--accent-green);
@@ -349,7 +349,7 @@ strong {
 }
 
 .simple-list.problem li::before {
-    content: "✗";
+    content: "âœ—";
     position: absolute;
     left: 0;
     color: var(--accent-red);
@@ -369,7 +369,7 @@ strong {
 }
 
 .experience-list li::before {
-    content: "→";
+    content: "â†’";
     position: absolute;
     left: 0;
     color: var(--accent-cta);
@@ -903,6 +903,7 @@ strong {
         padding: 16px 20px;
     }
 }
+
 /* ========================================
    IMPACT HEADER (HOOK) - POSTER STYLE
    ======================================== */
@@ -911,8 +912,8 @@ strong {
 @font-face {
     font-family: 'Kangge';
     src: url('fontes/Kangge.woff2') format('woff2'),
-         url('fontes/Kangge.ttf') format('truetype'),
-         url('fontes/Kangge.otf') format('opentype');
+        url('fontes/Kangge.ttf') format('truetype'),
+        url('fontes/Kangge.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -929,12 +930,17 @@ strong {
 }
 
 .whisper {
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    font-style: italic;
+    display: inline-block;
+    font-size: 0.75rem;
+    color: var(--text-dark);
+    font-weight: 700;
     margin-bottom: 2rem;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 2px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 6px 16px;
+    border-radius: 50px;
+    background: rgba(0, 0, 0, 0.02);
 }
 
 .impact-container {
@@ -965,17 +971,16 @@ strong {
     color: var(--accent-cta);
 }
 
-/* �cones flutuantes - Base */
+/* Ícones flutuantes - Base */
 .impact-icon {
     position: absolute;
     z-index: 3;
-    filter: drop-shadow(0 8px 12px rgba(0,0,0,0.12)) 
-            invert(46%) sepia(66%) saturate(3024%) hue-rotate(1deg) brightness(103%) contrast(106%);
+    filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.12)) invert(46%) sepia(66%) saturate(3024%) hue-rotate(1deg) brightness(103%) contrast(106%);
     animation: floatIcon 5s ease-in-out infinite;
     max-width: 18%;
 }
 
-/* Posicionamento dos �cones - Mobile First */
+/* Posicionamento dos ícones - Mobile First */
 .icon-rodo {
     width: clamp(60px, 18vw, 140px);
     top: 0%;
@@ -1000,15 +1005,30 @@ strong {
     animation-delay: 4s;
 }
 
-/* Anima��o de flutuar */
+/* Animação de flutuar */
 @keyframes floatIcon {
-    0%, 100% { transform: translateY(0) rotate(var(--rotation)); }
-    50% { transform: translateY(-12px) rotate(var(--rotation)); }
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(var(--rotation));
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(var(--rotation));
+    }
 }
 
-.icon-rodo { --rotation: -12deg; }
-.icon-spray { --rotation: 18deg; }
-.icon-bobina { --rotation: -8deg; }
+.icon-rodo {
+    --rotation: -12deg;
+}
+
+.icon-spray {
+    --rotation: 18deg;
+}
+
+.icon-bobina {
+    --rotation: -8deg;
+}
 
 /* Divider */
 .divider {
@@ -1024,7 +1044,14 @@ strong {
     font-size: clamp(1.1rem, 4.5vw, 1.8rem);
     font-weight: 500;
     text-align: center;
-    line-height: 1.5;
+    line-height: 1.4;
+    color: var(--text-dark);
+}
+
+.tagline em {
+    color: var(--accent-cta);
+    font-style: italic;
+    font-weight: 700;
 }
 
 /* Tablet/Desktop adjustments */
@@ -1034,24 +1061,23 @@ strong {
         line-height: 0.8;
         letter-spacing: 0px;
     }
-    
+
     .impact-icon {
         max-width: 15%;
     }
-    
+
     .icon-rodo {
         top: -10%;
         left: -5%;
     }
-    
+
     .icon-spray {
         top: 40%;
         right: -8%;
     }
-    
+
     .icon-bobina {
         bottom: -8%;
         left: 8%;
     }
 }
-
